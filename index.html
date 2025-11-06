@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+  
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+ 
+
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+
+
+
+
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Quiz App</h1>
+
+    <div id="start-screen">
+      <button id="start-btn" class="btn">Start Quiz</button>
+    </div>
+
+    <div id="quiz-screen" class="hidden">
+      <div class="header">
+        <p id="timer">2:00</p>
+      </div>
+
+      <p id="ques" class="question"></p>
+
+      <div class="options">
+        <label><input type="radio" name="options" value="1" onclick="clicked()"> <span id="opt1"></span></label><br>
+
+        <label><input type="radio" name="options" value="2" onclick="clicked()"> <span id="opt2"></span></label><br>
+        <label><input type="radio" name="options" value="3" onclick="clicked()"> <span id="opt3"></span></label><br>
+     
+     
+     
+      </div>
+
+      <button id="btn" class="btn" disabled onclick="nextQuestion()">Next</button>
+   
+   
+   
+    </div>
+  </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
